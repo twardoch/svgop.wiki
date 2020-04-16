@@ -1,0 +1,10 @@
+Welcome to the svgop wiki!
+
+Some other b
+SVG tools
+
+https://github.com/pshihn/rough
+
+https://github.com/vega/vega/blob/master/README.md
+
+https://github.com/jonobr1/two.js
